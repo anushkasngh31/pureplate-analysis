@@ -1,0 +1,8 @@
+
+{
+  "name": "PurePlate Analysis",
+  "description": "Scan food ingredient labels to get instant health ratings and nutritional quality reviews using advanced AI analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
